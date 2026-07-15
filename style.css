@@ -1,0 +1,386 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins";
+}
+body{
+    background-color: black;
+    color:white ;
+}
+.header{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to top,#000000cc,#00000078 60%, #000000cc 100% ),url(project-3-background-image.jpg);
+       /* background-size: cover;   */
+       background-position: center;
+       padding: 10px 10%;
+       position: relative;
+} 
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+}
+.logo{
+    width: 150px;
+    cursor: pointer;
+}
+nav button{
+    border: 0;
+    outline: 0;
+    background: crimson;
+    padding: 9px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.language-btn{
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid white;
+    padding: 7px 12px ;
+    color: aliceblue;
+}
+.language-btn img{
+    width: 10px;
+    margin-left: 10px;
+}
+.sign-in-btn:hover{
+      background-color:brown;
+}
+.sign-in-btn{
+    transition:background-color 0.5s ease-out;
+}
+.header-content{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform:translate(-50% , -50%);
+    text-align: center;
+    margin-top: 100px;
+    width: 100%;
+}
+.header-content h1{
+    font-size: 55px;
+    line-height: 70px;
+    font-weight: 600px;
+    max-width:1000px;
+    margin:20px auto;
+}
+.header-content h3{
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.email-signup{
+    background: black;
+    border-radius: 4px;
+    border: 1px solid beige;
+    display: flex;
+    align-items: center;
+    margin: 30px auto;
+    max-width: 650px;
+}
+ .email-signup input{
+    flex: 1; 
+    background: transparent;
+    border: 0;
+    outline: 0;
+    margin-left: 20px;
+    padding: 18px 10px;
+    font-size: 16px;
+    color: white;
+    caret-color: white;
+}
+.email-signup input::placeholder{
+  color:whitesmoke;
+}
+.email-signup button{
+    background: crimson;
+    outline: 0;
+    border: 0;
+    color: aliceblue;
+    cursor: pointer;
+    padding: 18px 30px;
+}
+.features{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 12%;
+    border-top: 8px solid #333;
+}
+
+/* ---------- Common Design ---------- */
+
+.features1,
+.features2,
+.features3,
+.features4{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 12%;
+    /* border-top:8px solid #333; */
+}
+
+/* ---------- Feature 1 ---------- */
+
+.text-col1{
+    flex-basis: 45%;
+}
+.img-col1{
+    flex-basis: 55%;
+    text-align: right;
+}
+.img-col1 img{
+    width: 600px;
+}
+
+/* ---------- Feature 2 ---------- */
+
+.text-col2{
+    flex-basis: 45%;
+}
+.img-col2{
+    flex-basis: 55%;
+    text-align: left;
+}
+.img-col2 img{
+    width: 600px;
+}
+
+/* ---------- Feature 3 ---------- */
+
+.text-col3{
+    flex-basis: 45%;
+}
+
+.img-col3{
+    flex-basis: 55%;
+    text-align: right;
+    
+}
+.img-col3 img{
+    width: 600px;
+}
+
+/* ---------- Feature 4 ---------- */
+
+.text-col4{
+    flex-basis: 45%;
+}
+.img-col4{
+    flex-basis: 55%;
+    text-align: left;
+}
+.img-col4 img{
+    width: 600px;
+}
+
+/* ---------- Headings ---------- */
+
+.features1 h2{
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.features2 h2{
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.features3 h2{
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.features4 h2{
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* ---------- Paragraph ---------- */
+
+.features1 p,
+.features2 p,
+.features3 p,
+.features4 p{
+    font-size: 26px;
+    line-height: 1.5;
+}
+
+/*------------ FAQ Section------------- */
+
+
+.faq{
+    padding:70px 12%;
+    /* border-top:8px solid #333; */
+}
+
+.faq h2{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:40px;
+}
+
+.faq-box{
+    background:#303030;
+    margin:10px auto;
+    max-width:900px;
+}
+
+.faq-box input{
+    display:none;
+}
+
+.question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px;
+    cursor:pointer;
+    font-size:24px;
+}
+
+.arrow{
+    transition:0.3s;
+}
+
+.answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.5s ease;
+    padding:0 25px;
+}
+
+.answer p{
+    padding:20px 0;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.faq-box input:checked + .question + .answer{
+    max-height:300px;
+}
+
+.faq-box input:checked + .question .arrow{
+    transform:rotate(180deg);
+}
+
+.faq-box:hover{
+    background:#414141;
+}
+small{
+    display: block;
+    text-align: center;
+    font-size: 20px;   /* apne hisaab se 18px-20px */
+    color: white;
+    margin: 20px 0;
+    padding-top: 70px ;
+}
+.footer{
+    max-width: 80vw;
+    margin: auto;
+    padding: 70px 0;
+    color: #b3b3b3;
+}
+
+.footer-top{
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.footer-top a{
+    color: #b3b3b3;
+}
+
+.footer-links{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.footer-links ul{
+    list-style: none;
+}
+
+.footer-links li{
+    margin: 15px 0;
+}
+
+.footer-links a{
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.language-btn{
+    margin-top: 30px;
+    padding: 8px 20px;
+    background: transparent;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.country{
+    margin-top: 25px;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+/*-----------Responsive Design------------- */
+
+@media screen and (max-width:768px){
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-content h1{
+        font-size: 35px;
+        line-height: 45px;
+    }
+
+    .header-content h3{
+        font-size: 18px;
+    }
+
+    .features1,
+    .features2,
+    .features3,
+    .features4{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .img-col1 img,
+    .img-col2 img,
+    .img-col3 img,
+    .img-col4 img{
+        width: 100%;
+    }
+
+    .email-signup{
+        flex-direction: column;
+        background: transparent;
+        border: none;
+        gap: 10px;
+    }
+
+    .email-signup input{
+        width: 100%;
+        border: 1px solid gray;
+        padding: 15px;
+    }
+
+    .footer-links{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
